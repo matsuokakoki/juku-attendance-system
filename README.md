@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/b085bbb6-1605-4017-a62c-a5898cf87872
+https://github.com/user-attachments/assets/b4f69a87-dd8b-45c5-9c56-ab7ec6070635
 
 既存の家庭向けQRコードとログイン手順を引き継ぐ、出席予定の確認・取消・管理アプリです。React / TypeScript / Vite、Hono / Cloudflare Workers、D1 / SQLiteで構成しています。
 
