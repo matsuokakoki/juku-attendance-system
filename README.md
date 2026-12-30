@@ -1,5 +1,9 @@
 # 一輝塾 出席管理システム
 
+## 紹介動画
+
+https://github.com/user-attachments/assets/b085bbb6-1605-4017-a62c-a5898cf87872
+
 既存の家庭向けQRコードとログイン手順を引き継ぐ、出席予定の確認・取消・管理アプリです。React / TypeScript / Vite、Hono / Cloudflare Workers、D1 / SQLiteで構成しています。
 
 ## 現在の公開先
